@@ -27,8 +27,8 @@ The backend runs on `http://localhost:3000`.
 
 ```bash
 cd frontend
-npm install
-npm run dev
+bun install
+bun run dev
 ```
 
 The frontend runs on Vite's default dev server, usually `http://localhost:5173`.
